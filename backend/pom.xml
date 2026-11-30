@@ -114,7 +114,7 @@
     <dependency>
       <groupId>org.springdoc</groupId>
       <artifactId>springdoc-openapi-starter-webmvc-api</artifactId>
-      <version>3.2.0</version>
+      <version>3.2.1</version>
     </dependency>
 
     <!-- MinIO 8.6.0 的 POM 声明的是 KMP 元数据包 okhttp（无 JVM 类），Maven 下需显式补 JVM 制品 -->
